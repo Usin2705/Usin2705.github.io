@@ -150,7 +150,8 @@ a:hover {
   white-space: nowrap;
 }
 
-.topbar-nav a:hover {
+.topbar-nav a:hover,
+.topbar-nav a[aria-current="page"] {
   background: var(--accent-soft);
   color: var(--ink);
 }
@@ -279,12 +280,19 @@ main h3 {
   padding: 0;
 }
 
-.tags li {
+.tags a {
   background: var(--accent-soft);
   border-radius: 999px;
   color: var(--accent);
+  display: inline-block;
   font-size: 0.86rem;
   padding: 3px 12px;
+  text-decoration: none;
+}
+
+.tags a:hover {
+  background: var(--accent);
+  color: var(--bg);
 }
 
 /* News */
@@ -372,6 +380,114 @@ main h3 {
   color: var(--muted);
   font-size: 0.95rem;
   margin: 22px 0 0;
+}
+
+/* Publications page */
+
+.page-single {
+  margin: 0 auto;
+  max-width: 820px;
+  padding: 48px var(--gutter) 72px;
+}
+
+.page-single h1 {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.lede {
+  color: var(--muted);
+  margin-bottom: 24px;
+  max-width: 68ch;
+}
+
+.tag-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  scroll-margin-top: calc(var(--topbar) + 16px);
+}
+
+.tag-filter a {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  display: inline-block;
+  font-size: 0.86rem;
+  padding: 3px 12px;
+  text-decoration: none;
+}
+
+.tag-filter a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.tag-filter a[aria-current="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+
+.filter-status {
+  color: var(--faint);
+  font-size: 0.9rem;
+  margin: 0 0 32px;
+}
+
+.pub-year + .pub-year {
+  margin-top: 40px;
+}
+
+.pub-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.pub-title a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.pub-authors {
+  color: var(--muted);
+  font-size: 0.93rem;
+  margin-top: 2px;
+}
+
+.pub-authors strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.pub-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.pub-tags a {
+  background: var(--accent-soft);
+  border-radius: 999px;
+  color: var(--accent);
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 1px 9px;
+  text-decoration: none;
+}
+
+.pub-tags a:hover {
+  background: var(--accent);
+  color: var(--bg);
 }
 
 /* Apps & demos */
