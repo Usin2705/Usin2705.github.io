@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Nhan Phan, doctoral researcher at Aalto University working on speech recognition, automatic speaking assessment, pronunciation feedback, and language learning technology."
+      content="Nhan Phan, doctoral researcher at Aalto University working on automatic speaking assessment, including assessment of interactional competence in dialogue, and speech technology for language learning."
     >
-    <meta name="theme-color" content="#f7f8f3">
-    <title>Nhan Phan | Speech AI and Language Learning</title>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfbf8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#131615" media="(prefers-color-scheme: dark)">
+    <title>Nhan Phan | Speech AI for Language Learning</title>
     <link rel="stylesheet" href="styles.css">
     <script defer src="script.js"></script>
     <script type="application/ld+json">
@@ -33,7 +35,9 @@
         "knowsAbout": [
           "Speech recognition",
           "Automatic speaking assessment",
+          "Interactional competence assessment",
           "Mispronunciation detection",
+          "Speech sound disorder",
           "Computer-assisted language learning",
           "Large language models",
           "Low-resource speech technology"
@@ -44,283 +48,253 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Nhan Phan home">
-        <span class="brand-mark" aria-hidden="true">N</span>
-        <span class="brand-text">Nhan Phan</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="site-nav" aria-label="Primary navigation" data-nav>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#apps">Apps</a>
-        <a href="#demos">Demos</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="topbar-name" href="#about">Nhan Phan</a>
+        <nav class="topbar-nav" aria-label="Sections">
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#service">Service</a>
+        </nav>
+      </div>
     </header>
 
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-inner">
-          <div class="hero-copy reveal">
-            <p class="eyebrow">Aalto University / Speech Recognition</p>
-            <h1 id="hero-title">Speech AI for language learning and assessment.</h1>
-            <p class="hero-lede">
-              I am Nhan Phan, a doctoral researcher building practical speech technology for
-              second-language speaking assessment, pronunciation feedback, and low-resource learning tools.
-            </p>
-            <div class="hero-actions" aria-label="Profile links">
-              <a class="button primary" href="mailto:nhan.phan@aalto.fi">Email</a>
-              <a class="button" href="https://www.aalto.fi/en/people/nhan-phan" target="_blank" rel="noreferrer">Aalto</a>
-              <a class="button" href="https://scholar.google.com/citations?user=nRMeyEUAAAAJ&hl=en" target="_blank" rel="noreferrer">Scholar</a>
-              <a class="button" href="https://orcid.org/0000-0003-2040-9834" target="_blank" rel="noreferrer">ORCID</a>
-            </div>
-          </div>
-
-          <aside class="profile-panel reveal" aria-label="Nhan Phan profile summary">
-            <div class="portrait-wrap">
-              <img src="photo.jpg" alt="Portrait of Nhan Phan" width="1100" height="1100" fetchpriority="high" decoding="async">
-            </div>
-            <div class="profile-card">
-              <div>
-                <p class="panel-label">Doctoral Researcher</p>
-                <h2>Nhan Phan</h2>
-                <p>Department of Information and Communications Engineering, Aalto University.</p>
-              </div>
-              <div class="signal" aria-hidden="true">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-            </div>
-          </aside>
+    <div class="page">
+      <aside class="profile" aria-label="Profile">
+        <img
+          class="profile-photo"
+          src="photo.jpg"
+          alt="Portrait of Nhan Phan"
+          width="1100"
+          height="1100"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="profile-id">
+          <h1>Nhan Phan</h1>
+          <p class="profile-role">Doctoral Researcher</p>
+          <p class="profile-org">Speech Recognition group<br>Aalto University</p>
         </div>
 
-        <div class="hero-metrics reveal" aria-label="Profile highlights">
-          <div>
-            <span>Research group</span>
-            <strong>Speech Recognition</strong>
-          </div>
-          <div>
-            <span>Recent output</span>
-            <strong>2023-2026</strong>
-          </div>
-          <div>
-            <span>Aalto-listed papers</span>
-            <strong>13</strong>
-          </div>
-          <div>
-            <span>Mobile apps</span>
-            <strong>3 learner tools</strong>
-          </div>
-        </div>
-      </section>
+        <ul class="profile-links">
+          <li>
+            <span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Espoo, Finland
+            </span>
+          </li>
+          <li>
+            <a href="mailto:nhan.phan@aalto.fi">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              nhan.phan@aalto.fi
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/chi-nhan-phan-cfa-a7965666/" target="_blank" rel="noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5c0-1.9 1.1-3 2.6-3s2.4 1 2.4 2.8V17"/></svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Usin2705" target="_blank" rel="noreferrer">
+              <svg class="icon icon-fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user=nRMeyEUAAAAJ&hl=en" target="_blank" rel="noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 4l10 5.5L12 15z"/><path d="M6 11.8v4.4c0 1.5 2.7 2.8 6 2.8s6-1.3 6-2.8v-4.4"/></svg>
+              Google Scholar
+            </a>
+          </li>
+          <li>
+            <a href="https://orcid.org/0000-0003-2040-9834" target="_blank" rel="noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 10.5V16M8.5 7.8v.01M11.5 16V8h1.7a4 4 0 0 1 0 8z"/></svg>
+              ORCID
+            </a>
+          </li>
+          <li>
+            <a href="https://www.aalto.fi/en/people/nhan-phan" target="_blank" rel="noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 20v-9M9.5 20v-9M14.5 20v-9M19 20v-9M2.5 9 12 4l9.5 5z"/></svg>
+              Aalto profile
+            </a>
+          </li>
+        </ul>
+      </aside>
 
-      <section class="section overview-section" aria-labelledby="overview-title">
-        <div class="section-kicker">Profile</div>
-        <div class="overview-grid reveal">
-          <h2 id="overview-title">Research that turns speech models into learner-facing systems.</h2>
-          <div class="overview-copy">
-            <p>
-              My work connects automatic speech recognition, spoken language assessment, and
-              computer-assisted language learning. The common thread is usable feedback: systems that
-              can help learners, teachers, and researchers even when task-specific data is limited.
-            </p>
-            <p>
-              Current applied work covers Finland Swedish mispronunciation detection, Whisper-based
-              automatic speaking assessment, Finnish L2 content feedback, and mobile learning apps
-              such as SaySuomi, SaySvenska, and Pop2TalkNordic.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section research-section" id="research" aria-labelledby="research-title">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker">Research</div>
-            <h2 id="research-title">Core directions</h2>
-          </div>
+      <main id="main">
+        <section id="about" aria-labelledby="about-title">
+          <h2 id="about-title">About</h2>
           <p>
-            A focused research agenda across speech modeling, feedback design, and language learning
-            applications.
+            I am a doctoral researcher in the Speech Recognition group at the Department of Information
+            and Communications Engineering, Aalto University. I work on automatic speaking assessment
+            (ASA) and feedback for second-language learners of Finnish, Finland Swedish, and English.
+            For English, my work includes CASA, an ASA model that is currently under review.
           </p>
-        </div>
-        <div class="research-grid">
-          <article class="reveal">
-            <span>01</span>
-            <h3>Automatic speaking assessment</h3>
-            <p>End-to-end scoring for spoken responses using compact speech encoders and lightweight aggregation.</p>
-          </article>
-          <article class="reveal">
-            <span>02</span>
-            <h3>Pronunciation feedback</h3>
-            <p>Mispronunciation detection and feedback methods for learners in low-resource language settings.</p>
-          </article>
-          <article class="reveal">
-            <span>03</span>
-            <h3>Learning applications</h3>
-            <p>Speech-enabled mobile tools for pronunciation practice, task completion, and self-study feedback.</p>
-          </article>
-          <article class="reveal">
-            <span>04</span>
-            <h3>Low-resource speech AI</h3>
-            <p>Robust modeling strategies for Finnish, Finland Swedish, and other under-supported tasks.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section publications-section" id="publications" aria-labelledby="publications-title">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker">Publications</div>
-            <h2 id="publications-title">Selected work</h2>
-          </div>
-          <div class="publication-tools" aria-label="Publication filters">
-            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter-button" type="button" data-filter="assessment" aria-pressed="false">Assessment</button>
-            <button class="filter-button" type="button" data-filter="pronunciation" aria-pressed="false">Pronunciation</button>
-            <button class="filter-button" type="button" data-filter="learning" aria-pressed="false">Learning apps</button>
-          </div>
-        </div>
-
-        <div class="publication-list" data-publication-list>
-          <article class="publication-item featured reveal" data-topic="assessment">
-            <time datetime="2025">2025</time>
-            <div>
-              <p class="venue">SLaTE 2025</p>
-              <h3>One Whisper to Grade Them All</h3>
-              <p>Efficient holistic automatic speaking assessment with a single Whisper-small encoder.</p>
-            </div>
-          </article>
-          <article class="publication-item featured reveal" data-topic="pronunciation">
-            <time datetime="2025">2025</time>
-            <div>
-              <p class="venue">Interspeech 2025</p>
-              <h3>Mispronunciation Detection Without L2 Pronunciation Dataset in Low-Resource Setting</h3>
-              <p>A practical case study for Finland Swedish pronunciation feedback with minimal L2 data.</p>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="learning">
-            <time datetime="2026">2026</time>
-            <div>
-              <p class="venue">International Journal of Language &amp; Communication Disorders</p>
-              <h3>Self-Supervised App-Based Speech Training for Children With Speech Sound Disorder</h3>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="assessment">
-            <time datetime="2025">2025</time>
-            <div>
-              <p class="venue">SLaTE 2025</p>
-              <h3>Exploring Ordinal Classification for Spoken Language Assessment</h3>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="assessment">
-            <time datetime="2025">2025</time>
-            <div>
-              <p class="venue">Language Testing</p>
-              <h3>Enhancing Second Language Speaking Assessment with Large Language Models</h3>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="learning">
-            <time datetime="2024">2024</time>
-            <div>
-              <p class="venue">Interspeech 2024</p>
-              <h3>CaptainA Self-Study Mobile App for Practising Speaking: Task Completion Assessment and Feedback with Generative AI</h3>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="assessment">
-            <time datetime="2024">2024</time>
-            <div>
-              <p class="venue">Interspeech 2024</p>
-              <h3>Automated Content Assessment and Feedback for Finnish L2 Learners</h3>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="learning">
-            <time datetime="2023">2023</time>
-            <div>
-              <p class="venue">IEEE Access</p>
-              <h3>Developing an AI-Assisted Low-Resource Spoken Language Learning App for Children</h3>
-            </div>
-          </article>
-          <article class="publication-item reveal" data-topic="learning pronunciation">
-            <time datetime="2023">2023</time>
-            <div>
-              <p class="venue">NoDaLiDa 2023</p>
-              <h3>CaptainA - A Mobile App for Practising Finnish Pronunciation</h3>
-            </div>
-          </article>
-        </div>
-        <a class="text-link reveal" href="https://www.aalto.fi/en/people/nhan-phan" target="_blank" rel="noreferrer">
-          Full Aalto publication record
-        </a>
-      </section>
-
-
-      <section class="section apps-section" id="apps" aria-labelledby="apps-title">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker">Mobile Apps</div>
-            <h2 id="apps-title">Learner-facing tools built from speech research.</h2>
-          </div>
           <p>
-            These apps are the applied side of my research: mobile experiences for practicing speaking,
-            pronunciation, and task completion with speech-driven feedback.
+            My current work extends ASA in two directions that go together: from monologue to dialogue,
+            and from a single holistic score to multidimensional assessment. Alongside overall
+            performance, the models assess fluency, pronunciation, grammar and vocabulary range, and,
+            in conversation, learners&rsquo; interactional competence. I also synthesise speech samples
+            to train ASA models where real learner data is scarce. Next, I plan to assess interactional
+            competence from video as well as audio, so that a model can use what is seen in a
+            conversation, not only what is heard.
           </p>
-        </div>
-        <div class="app-grid">
-          <article class="app-card primary reveal">
-            <p class="app-meta">Finnish speaking practice</p>
-            <h3>SaySuomi</h3>
-            <p>
-              A mobile practice app for Finnish learners, connecting speaking tasks with pronunciation
-              and content-oriented feedback.
-            </p>
-          </article>
-          <article class="app-card reveal">
-            <p class="app-meta">Swedish pronunciation practice</p>
-            <h3>SaySvenska</h3>
-            <p>
-              A mobile app focused on Swedish and Finland Swedish pronunciation practice, aligned with
-              low-resource mispronunciation detection research.
-            </p>
-          </article>
-          <article class="app-card reveal">
-            <p class="app-meta">Game-based speaking practice</p>
-            <h3>Pop2TalkNordic</h3>
-            <p>
-              A Nordic language-learning app that frames pronunciation and speaking practice through
-              interactive, learner-friendly mobile activities.
-            </p>
-          </article>
-        </div>
-      </section>
-
-
-      <section class="section demos-section" id="demos" aria-labelledby="demos-title">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker">Video Demos</div>
-            <h2 id="demos-title">Short demos of applied speech-learning systems.</h2>
-          </div>
           <p>
-            These videos show the learner-facing side of my work, from mobile speech practice to
-            automatic content assessment and personalized feedback.
+            I also build the learner-facing side: pronunciation feedback and the mobile apps SaySuomi,
+            SaySvenska, and Pop2TalkNordic.
           </p>
-        </div>
-        <div class="demo-grid">
-          <article class="demo-card reveal">
-            <div class="demo-player">
+          <ul class="tags" aria-label="Research interests">
+            <li>Automatic speaking assessment</li>
+            <li>Interactional competence</li>
+            <li>Synthetic speech for data augmentation</li>
+            <li>Multimodal assessment</li>
+            <li>Mispronunciation detection</li>
+            <li>Speech sound disorder</li>
+            <li>Computer-assisted language learning</li>
+            <li>Low-resource speech technology</li>
+          </ul>
+        </section>
+
+        <section id="news" aria-labelledby="news-title">
+          <h2 id="news-title">News</h2>
+          <!--
+            Newest first. To add an item, copy this template to the top of the list:
+            <li>
+              <time datetime="YYYY-MM">Mon YYYY</time>
+              <p>What happened. Plain text; link only video demos.</p>
+            </li>
+            Only the six newest items show by default; the rest appear behind a "See more" button.
+          -->
+          <ol class="news" data-news>
+            <li>
+              <time datetime="2026-11">Nov 2026</time>
+              <p>
+                Presented the development of the automated speaking assessment system for SaySuomi at the
+                final seminar of the DigiTala in Action project.
+              </p>
+            </li>
+            <li>
+              <time datetime="2026-10">Oct 2026</time>
+              <p>
+                Presented CASA (talk) and the SaySuomi app (poster) at FCAI AI Day 2026.
+              </p>
+            </li>
+            <li>
+              <time datetime="2026-09">Sep 2026</time>
+              <p>
+                Research visit to the ALTA Institute (Automated Language Teaching and Assessment),
+                Department of Engineering, University of Cambridge, hosted by Prof. Kate Knill
+                (3&ndash;10 September).
+              </p>
+            </li>
+            <li>
+              <time datetime="2026-02">Feb 2026</time>
+              <p>
+                Published a
+                <a href="https://doi.org/10.5281/zenodo.18526178" target="_blank" rel="noreferrer">video demo</a>
+                of the Pop2TalkNordic app used in our Swedish speech sound disorder study.
+              </p>
+            </li>
+            <li>
+              <time datetime="2025-11">Nov 2025</time>
+              <p>
+                Presented SaySvenska at FCAI AI Day 2025, and generative AI for Finnish speaking task
+                generation, assessment and feedback at the Technology for Second Language Learning
+                Conference in Ames, Iowa.
+              </p>
+            </li>
+            <li>
+              <time datetime="2025-08">Aug 2025</time>
+              <p>
+                Three papers at Interspeech 2025 and SLaTE 2025, on Whisper-based holistic speaking
+                assessment, ordinal classification for spoken language assessment, and mispronunciation
+                detection for Finland Swedish without an L2 dataset.
+              </p>
+            </li>
+            <li>
+              <time datetime="2024-09">Sep 2024</time>
+              <p>
+                Two papers at Interspeech 2024, including a
+                <a href="https://www.youtube.com/watch?v=cRskPKsSM3g" target="_blank" rel="noreferrer">Show &amp; Tell demo</a>
+                of the CaptainA self-study speaking app.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="publications" aria-labelledby="publications-title">
+          <h2 id="publications-title">Selected Publications</h2>
+          <ol class="pubs">
+            <li>
+              <p class="pub-meta">International Journal of Language &amp; Communication Disorders &middot; 2026</p>
+              <p class="pub-title">Self-Supervised App-Based Speech Training for Children With Speech Sound Disorder</p>
+            </li>
+            <li>
+              <p class="pub-meta">SLaTE 2025</p>
+              <p class="pub-title">One Whisper to Grade Them All</p>
+              <p class="pub-note">Efficient holistic automatic speaking assessment with a single Whisper-small encoder.</p>
+            </li>
+            <li>
+              <p class="pub-meta">Interspeech 2025</p>
+              <p class="pub-title">Mispronunciation Detection Without L2 Pronunciation Dataset in Low-Resource Setting</p>
+              <p class="pub-note">A case study for Finland Swedish pronunciation feedback with minimal L2 data.</p>
+            </li>
+            <li>
+              <p class="pub-meta">SLaTE 2025</p>
+              <p class="pub-title">Exploring Ordinal Classification for Spoken Language Assessment</p>
+            </li>
+            <li>
+              <p class="pub-meta">Language Testing &middot; 2025</p>
+              <p class="pub-title">Enhancing Second Language Speaking Assessment with Large Language Models</p>
+            </li>
+            <li>
+              <p class="pub-meta">Interspeech 2024 &middot; Show &amp; Tell</p>
+              <p class="pub-title">CaptainA Self-Study Mobile App for Practising Speaking: Task Completion Assessment and Feedback with Generative AI</p>
+            </li>
+            <li>
+              <p class="pub-meta">Interspeech 2024</p>
+              <p class="pub-title">Automated Content Assessment and Feedback for Finnish L2 Learners</p>
+            </li>
+            <li>
+              <p class="pub-meta">IEEE Access &middot; 2023</p>
+              <p class="pub-title">Developing an AI-Assisted Low-Resource Spoken Language Learning App for Children</p>
+            </li>
+            <li>
+              <p class="pub-meta">NoDaLiDa 2023</p>
+              <p class="pub-title">CaptainA &ndash; A Mobile App for Practising Finnish Pronunciation</p>
+            </li>
+          </ol>
+          <p class="more">
+            Full list on
+            <a href="https://scholar.google.com/citations?user=nRMeyEUAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+            and the
+            <a href="https://www.aalto.fi/en/people/nhan-phan" target="_blank" rel="noreferrer">Aalto research portal</a>.
+          </p>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Apps &amp; Demos</h2>
+          <ul class="apps">
+            <li>
+              <h3>SaySuomi</h3>
+              <p>Finnish speaking practice with pronunciation and content feedback.</p>
+            </li>
+            <li>
+              <h3>SaySvenska</h3>
+              <p>Swedish and Finland Swedish pronunciation practice, built on our low-resource mispronunciation detection work.</p>
+            </li>
+            <li>
+              <h3>Pop2TalkNordic</h3>
+              <p>Game-based speaking practice for children, used in our app-based speech sound disorder training study.</p>
+              <a href="https://doi.org/10.5281/zenodo.18526178" target="_blank" rel="noreferrer">Video demo on Zenodo</a>
+            </li>
+          </ul>
+
+          <figure class="demo">
+            <div class="demo-frame">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/cRskPKsSM3g"
                 title="Interspeech 2024 Show and Tell: CaptainA task completion assessment and feedback with generative AI"
@@ -330,93 +304,125 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <p class="demo-source">YouTube / Interspeech 2024 Show &amp; Tell</p>
-            <h3>Automatic content assessment and personalized feedback</h3>
-            <p>
-              Demo accompanying <em>CaptainA self-study mobile app for practising speaking: task
-              completion assessment and feedback with generative AI</em>, showing how spoken answers
-              are assessed for content and turned into learner feedback.
-            </p>
-            <a href="https://www.youtube.com/watch?v=cRskPKsSM3g" target="_blank" rel="noreferrer">Watch on YouTube</a>
-          </article>
-          <article class="demo-card reveal">
-            <p class="demo-source">Zenodo / Video recording</p>
-            <h3>Pop2TalkNordic mobile app for the Swedish speech sound disorder study</h3>
-            <p>
-              Video demo of the Pop2TalkNordic mobile app used in the Swedish speech sound disorder
-              study, the app behind the self-supervised app-based speech training work.
-            </p>
-            <p class="demo-cite">
-              Phan Chi, N. (2026, February 8). <em>Video demo of the Pop2TalkNordic mobile app for the
-              Swedish speech sound disorder study</em> [Video recording]. Zenodo.
-              doi:10.5281/zenodo.18526178
-            </p>
-            <a href="https://doi.org/10.5281/zenodo.18526178" target="_blank" rel="noreferrer">Watch on Zenodo</a>
-          </article>
-        </div>
-      </section>
+            <figcaption>
+              CaptainA: automatic content assessment and personalised feedback on spoken answers.
+              Interspeech 2024 Show &amp; Tell.
+            </figcaption>
+          </figure>
+        </section>
 
-      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker">Expertise</div>
-            <h2 id="skills-title">Speech assessment and learner feedback.</h2>
-          </div>
-        </div>
-        <div class="skills-grid">
-          <section class="reveal" aria-labelledby="skill-research">
-            <h3 id="skill-research">Speech AI methods</h3>
-            <ul>
-              <li>Automatic speech recognition</li>
-              <li>Speech representation learning</li>
-              <li>Automatic speaking assessment</li>
-              <li>Mispronunciation detection</li>
-              <li>Large language models for assessment</li>
-            </ul>
-          </section>
-          <section class="reveal" aria-labelledby="skill-feedback">
-            <h3 id="skill-feedback">Learning feedback</h3>
-            <ul>
-              <li>Pronunciation feedback design</li>
-              <li>Task completion assessment</li>
-              <li>Mobile speaking practice</li>
-              <li>Learner-facing feedback loops</li>
-              <li>App-based speech training</li>
-            </ul>
-          </section>
-          <section class="reveal" aria-labelledby="skill-domain">
-            <h3 id="skill-domain">Research contexts</h3>
-            <ul>
-              <li>Finnish L2 learning</li>
-              <li>Finland Swedish pronunciation</li>
-              <li>Nordic language learning</li>
-              <li>Speech sound disorder training</li>
-              <li>Educational assessment</li>
-            </ul>
-          </section>
-        </div>
-      </section>
+        <section id="teaching" aria-labelledby="teaching-title">
+          <h2 id="teaching-title">Teaching</h2>
+          <ul class="entries">
+            <li>
+              <span class="entry-kind">Lecturing</span>
+              <p>Lecture on end-to-end ASR with deep neural networks in the Speech Recognition course at Aalto University, 2025 and 2026.</p>
+            </li>
+            <li>
+              <span class="entry-kind">Assisting</span>
+              <p>Teaching assistant for Speech Recognition and Statistical Natural Language Processing at Aalto University.</p>
+            </li>
+            <li>
+              <span class="entry-kind">Award</span>
+              <p>
+                Best (TA)<sup>2</sup>, &ldquo;Totally Awesome Teaching Assistant&rdquo;, for outstanding
+                performance and dedication in the Speech Recognition and Statistical NLP courses,
+                2024&ndash;2025. Awarded by the course organizers, Prof. Mikko Kurimo and Dr. Tamás
+                Grósz.
+              </p>
+            </li>
+            <li>
+              <span class="entry-kind">Award</span>
+              <p>
+                High-quality teaching recognition from the Aalto School of Electrical Engineering for the
+                Speech Recognition course, shared by its lecturers and teaching assistants, 2024&ndash;2025.
+              </p>
+            </li>
+          </ul>
+        </section>
 
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="contact-inner reveal">
-          <div>
-            <div class="section-kicker">Contact</div>
-            <h2 id="contact-title">Interested in speech AI for learning or assessment?</h2>
-          </div>
-          <div class="contact-card">
-            <a href="mailto:nhan.phan@aalto.fi">nhan.phan@aalto.fi</a>
-            <a href="https://www.aalto.fi/en/people/nhan-phan" target="_blank" rel="noreferrer">Aalto profile</a>
-            <a href="https://scholar.google.com/citations?user=nRMeyEUAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
-            <a href="https://orcid.org/0000-0003-2040-9834" target="_blank" rel="noreferrer">ORCID</a>
-            <a href="https://www.linkedin.com/in/chi-nhan-phan-cfa-a7965666/" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
-        </div>
-      </section>
-    </main>
+        <section id="service" aria-labelledby="service-title">
+          <h2 id="service-title">Service &amp; Talks</h2>
+          <ul class="entries">
+            <li>
+              <span class="entry-kind">Reviewing</span>
+              <p>Reviewer for the journal <em>Speech Communication</em>.</p>
+            </li>
+            <li>
+              <span class="entry-kind">Organizing</span>
+              <p>
+                Volunteer organizer of the
+                <a href="https://sites.google.com/view/sigslate" target="_blank" rel="noreferrer">SLaTE Webinar Series</a>
+                for ISCA SIG-SLaTE, the special interest group on Speech and Language Technology in Education.
+              </p>
+            </li>
+          </ul>
 
-    <footer class="site-footer">
-      <p>&copy; <span data-year></span> Nhan Phan. Static site ready for GitHub Pages.</p>
-      <a href="#top">Back to top</a>
+          <h3 class="subhead">Other talks &amp; posters</h3>
+          <ol class="talks">
+            <li>
+              <span class="talk-year">2026</span>
+              <ul>
+                <li>
+                  <p class="talk-title">Development of the Automated Speaking Assessment System for SaySuomi</p>
+                  <p class="talk-meta">Talk &middot; DigiTala in Action final seminar</p>
+                </li>
+                <li>
+                  <p class="talk-title">CASA: Content-Acoustic Speaking Assessment with Speech Encoder and Large Language Model</p>
+                  <p class="talk-meta">Talk &middot; FCAI AI Day</p>
+                </li>
+                <li>
+                  <p class="talk-title">SaySuomi Mobile App: Toward Multidimensional Automatic Speaking Assessment of Spoken Finnish</p>
+                  <p class="talk-meta">Poster &middot; FCAI AI Day</p>
+                </li>
+                <li>
+                  <p class="talk-title">Zero-Shot Target-Phoneme Mispronunciation Detection and Adaptive Feedback for Swedish Children with Speech Sound Disorder</p>
+                  <p class="talk-meta">Fonetiikan p&auml;iv&auml;t</p>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <span class="talk-year">2025</span>
+              <ul>
+                <li>
+                  <p class="talk-title">SaySvenska: Zero-Shot Mispronunciation Detection for Finland Swedish in Low-Resource Settings</p>
+                  <p class="talk-meta">Talk &middot; FCAI AI Day</p>
+                </li>
+                <li>
+                  <p class="talk-title">GenAI in Automatic Finnish Speaking Task Generation, Assessment, Explanation and Personalized Feedback</p>
+                  <p class="talk-meta">Technology for Second Language Learning Conference, Ames, Iowa, USA</p>
+                </li>
+                <li>
+                  <p class="talk-title">Leveraging LLM in Speaking Assessment and Application for Learning Finnish</p>
+                  <p class="talk-meta">Talk &middot; Fonetiikan p&auml;iv&auml;t, Turku</p>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <span class="talk-year">2024</span>
+              <ul>
+                <li>
+                  <p class="talk-title">CaptainA L2 Self-Practising Mobile App That Provides Speaking Assessment and Feedback with Generative AI</p>
+                  <p class="talk-meta">Talk &middot; FCAI AI Day</p>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <span class="talk-year">2023</span>
+              <ul>
+                <li>
+                  <p class="talk-title">CaptainA &ndash; A Mobile App for Practising Finnish Pronunciation</p>
+                  <p class="talk-meta">Poster &middot; FCAI AI Day</p>
+                </li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; <span data-year>2026</span> Nhan Phan</p>
     </footer>
   </body>
 </html>

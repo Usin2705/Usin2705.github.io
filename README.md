@@ -1,27 +1,33 @@
 # Nhan Phan Personal Website
 
-Static personal website for research, publications, mobile apps, video demos, expertise, and contact links.
+Static academic homepage: profile and contact links, news, selected publications, apps and demos, teaching, and service/talks.
 
 ## Files
 
-- `index.html` - page content, SEO metadata, and structured profile data.
-- `styles.css` - responsive visual design.
-- `script.js` - mobile navigation, publication filtering, active navigation, reveal animation, and footer year.
+- `index.html` - all page content, SEO metadata, and structured profile data.
+- `styles.css` - layout and theme (follows the system light/dark setting).
+- `script.js` - footer year and the news "See more" toggle.
+- `photo.jpg` - profile photo.
+
+## Adding news
+
+News lives in the `<ol class="news">` list in `index.html`, newest first. Copy an existing item to the top:
+
+```html
+<li>
+  <time datetime="2026-11">Nov 2026</time>
+  <p>What happened.</p>
+</li>
+```
+
+Keep news items as plain text; the only links are to video demos.
+
+The six newest items are shown by default; older ones appear behind a "See more" button.
 
 ## Preview
 
 Open `index.html` in a browser. No build step or package installation is required.
 
-## Deploy on GitHub Pages
+## Deploy
 
-1. Create a public repository named `Usin2705.github.io`.
-2. Add these files to the repository root.
-3. In GitHub, open Settings > Pages.
-4. Choose deployment from the default branch and root folder.
-5. Visit `https://Usin2705.github.io` after GitHub finishes publishing.
-
-A custom domain can be added later without changing the site structure.
-
-## Content Sources
-
-Profile, role, contact email, ORCID, publication titles, app names, and video demo links are based on public academic profile links and details provided for the site.
+The site is served by GitHub Pages from the root of the `main` branch at `https://Usin2705.github.io`.
